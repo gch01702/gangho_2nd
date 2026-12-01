@@ -98,21 +98,23 @@
 
 # print(type(100))
 # print(type("100"))
-age_text = input("나이: ")
-print(age_text, type(age_text))
-age = int(age_text)
-print(age + 5)
+# age_text = input("나이: ")
+# print(age_text, type(age_text))
+# age = int(age_text)
+# print(age + 5)
 
-s1 = int(input("1차: "))
-s2 = int(input("2차: "))
-print(f"평균: {(s1+s2)/2}")
+# s1 = int(input("1차: "))
+# s2 = int(input("2차: "))
+# print(f"평균: {(s1+s2)/2}")
 
-score = int(input("위험 점수 (0-100): "))
+# score = int(input("위험 점수 (0-100): "))
 
-percent = float(score)
-grade = score // 20       # 0-19→0급
-risk_text = "점수: " + str(score)
+# percent = float(score)
+# grade = score // 20       # 0-19→0급
+# risk_text = "점수: " + str(score)
 
-a1 = int(input("작업자 1: "))
-a2 = int(input("작업자 2: "))
-print(f"평균: {(a1+a2)/2}, 최대: {max(a1,a2)}")
+# a1 = int(input("작업자 1: "))
+# a2 = int(input("작업자 2: "))
+# print(f"평균: {(a1+a2)/2}, 최대: {max(a1,a2)}")
+
+print("hello")
